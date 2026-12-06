@@ -1,0 +1,5 @@
+module FilesystemHybridAbi [system] {
+    header "nv/filesystem/FilesystemHybridAbi.generated.h"
+    header "nv/filesystem/FilesystemHybridWire.generated.h"
+    export *
+}

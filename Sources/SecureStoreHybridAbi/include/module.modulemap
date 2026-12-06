@@ -1,0 +1,5 @@
+module SecureStoreHybridAbi [system] {
+    header "nv/secure_store/SecureStoreHybridAbi.generated.h"
+    header "nv/secure_store/SecureStoreHybridWire.generated.h"
+    export *
+}

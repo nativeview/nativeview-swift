@@ -1,0 +1,5 @@
+module LinkingHybridAbi [system] {
+    header "nv/linking/LinkingHybridAbi.generated.h"
+    header "nv/linking/LinkingHybridWire.generated.h"
+    export *
+}
